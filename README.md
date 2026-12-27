@@ -1,14 +1,4 @@
-<a href="https://oniban.github.io/portfolio/"><img src="banner.png" width="100%" alt="Anirban, over a halftone Great Wave" /></a>
-
-<div align="center">
-
-### Developer by craft, roboticist by curiosity.
-
-I build software for things that learn and machines that move.
-
-<a href="https://oniban.github.io/portfolio/"><img src="https://img.shields.io/badge/View_my_portfolio-2F6F86?style=for-the-badge" alt="View my portfolio" /></a>
-
-</div>
+<a href="https://oniban.github.io/portfolio/"><img src="banner.png" width="100%" alt="Developer by craft, roboticist by curiosity. I build software for things that learn and machines that move. View my portfolio." /></a>
 
 ## Tech stack
 
