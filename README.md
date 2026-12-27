@@ -12,7 +12,7 @@
 
 **Tools**
 
-![Linux](https://img.shields.io/badge/Linux-1F1F28?style=for-the-badge&logo=linux&logoColor=FCC624) ![Git](https://img.shields.io/badge/Git-1F1F28?style=for-the-badge&logo=git&logoColor=F05032) ![VS Code](https://img.shields.io/badge/VS_Code-1F1F28?style=for-the-badge)
+![Linux](https://img.shields.io/badge/Linux-1F1F28?style=for-the-badge&logo=linux&logoColor=FCC624) ![Git](https://img.shields.io/badge/Git-1F1F28?style=for-the-badge&logo=git&logoColor=F05032)
 
 ---
 
