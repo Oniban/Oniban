@@ -8,7 +8,7 @@
 
 **ML & Vision**
 
-![PyTorch](https://img.shields.io/badge/PyTorch-1F1F28?style=for-the-badge&logo=pytorch&logoColor=EE4C2C) ![OpenCV](https://img.shields.io/badge/OpenCV-1F1F28?style=for-the-badge&logo=opencv&logoColor=7C6CFF) ![NumPy](https://img.shields.io/badge/NumPy-1F1F28?style=for-the-badge&logo=numpy&logoColor=4DABCF) ![SciPy](https://img.shields.io/badge/SciPy-1F1F28?style=for-the-badge&logo=scipy&logoColor=8CAAE6) ![ONNX](https://img.shields.io/badge/ONNX-1F1F28?style=for-the-badge&logo=onnx&logoColor=C8D3D5) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-1F1F28?style=for-the-badge&logo=huggingface&logoColor=FFD21E) ![CUDA](https://img.shields.io/badge/CUDA-1F1F28?style=for-the-badge&logo=nvidia&logoColor=76B900) ![Open3D](https://img.shields.io/badge/Open3D-1F1F28?style=for-the-badge)
+![PyTorch](https://img.shields.io/badge/PyTorch-1F1F28?style=for-the-badge&logo=pytorch&logoColor=EE4C2C) ![OpenCV](https://img.shields.io/badge/OpenCV-1F1F28?style=for-the-badge&logo=opencv&logoColor=7C6CFF) ![NumPy](https://img.shields.io/badge/NumPy-1F1F28?style=for-the-badge&logo=numpy&logoColor=4DABCF) ![SciPy](https://img.shields.io/badge/SciPy-1F1F28?style=for-the-badge&logo=scipy&logoColor=8CAAE6) ![ONNX](https://img.shields.io/badge/ONNX-1F1F28?style=for-the-badge&logo=onnx&logoColor=C8D3D5) ![CUDA](https://img.shields.io/badge/CUDA-1F1F28?style=for-the-badge&logo=nvidia&logoColor=76B900) ![Open3D](https://img.shields.io/badge/Open3D-1F1F28?style=for-the-badge)
 
 **Web**
 
