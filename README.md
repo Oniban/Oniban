@@ -1,4 +1,4 @@
-<a href="https://oniban.github.io/portfolio/"><img src="banner.png" width="100%" alt="Developer by craft, roboticist by curiosity. I build software for things that learn and machines that move. View my portfolio." /></a>
+<a href="https://oniban.github.io/portfolio/"><img src="wave-intro.png" width="100%" alt="Developer by craft, roboticist by curiosity. I build software for things that learn and machines that move. View my portfolio." /></a>
 
 ## Tech stack
 
