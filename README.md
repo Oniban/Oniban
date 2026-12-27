@@ -21,6 +21,8 @@
 ---
 
 <div align="center">
+  <a href="https://www.linkedin.com/in/anirban-dutta-931827219/"><img src="https://img.shields.io/badge/LinkedIn-2F6F86?style=for-the-badge" alt="LinkedIn" /></a>
+  <br /><br />
   <i>"Let it Happen."</i>
   <br /><br />
   <img src="https://komarev.com/ghpvc/?username=Oniban&label=Profile%20Views&color=7FB4CA&style=flat" alt="Profile views" />
