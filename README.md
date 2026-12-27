@@ -1,5 +1,7 @@
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Anirban+%F0%9F%91%8B;" />
+  <br />
+  <a href="https://oniban.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-oniban.github.io-58A6FF?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio: oniban.github.io/portfolio" /></a>
 </div>
 
 
